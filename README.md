@@ -19,7 +19,7 @@ stop an evil professor’s experiment.
 
 
 ## Code Structure
-* `inf112.zoombiegeddon` – code you can use as a starting point (rename to something sensible!)
+* `inf112.zoombiegeddon` – code you can use as a starting point (rename to something sensible!) <-- Did you not rename it?
 	* `inf112.zoombiegeddon.app` – classes for launching the program
 	* `inf112.zoombiegeddon.model` – model classes
 	* `inf112.zoombiegeddon.view` – view classes
