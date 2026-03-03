@@ -15,7 +15,7 @@ public enum Sfx {
     /**
      * @param  path The name of the file (including extension) located in "assets/audio/sfx/".
      */
-    Sfx(String path) {
+    Sfx(String path) { // public/private/protected ?
         this.path = path;
     }
 
