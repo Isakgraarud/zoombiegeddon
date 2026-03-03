@@ -18,3 +18,19 @@
     * **Game Over:** Som spiller ønsker jeg å få beskjed når jeg har gått tom for liv og må starte på nytt, slik at jeg vet når runden er over.
     * **Seier:** Som spiller ønsker jeg å kunne bekjempe den onde UiB-professoren til slutt, slik at jeg føler at jeg har gjennomført historien og reddet dyrene.
 
+<!-- Brukerhistoriene er en grei start, men dere mangler "akseptansekriterier" og "arbeidssoppgaver" for hver del
+under er eksempel på dette:
+-->
+
+## Samle poeng:
+**Brukerhistorier:**
+- Som spiller ønsker jeg å kunne samle poenggjenstander, slik at jeg kan få høyere poengsum.
+
+**Akseptansekriterer:**
+- Poenggjenstander (diamanter) plasseres på brettet.
+- Spilleren kan plukke dem opp.
+- Poengsum oppdateres og vises tydelig.
+
+**Arbeidsoppgave:**
+- Legge til poenggjenstander i kartet.
+- Oppdatere kollisjonslogikk.
