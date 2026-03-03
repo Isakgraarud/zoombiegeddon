@@ -11,6 +11,6 @@ public enum EntityState {
     RUNNING,
     JUMPING,
     FALLING,
-    PUNCHING,
+    PUNCHING, // This seems very Human/Enemy, not bullet
     DEAD
 }

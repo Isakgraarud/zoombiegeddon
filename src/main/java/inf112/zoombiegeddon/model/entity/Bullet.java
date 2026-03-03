@@ -76,6 +76,24 @@ public class Bullet extends Entity implements IProjectile {
     protected EntityState determineMovingState() {
         return EntityState.IDLE;
     }
+    // If entitystate is not relevant for this class, maybe it should not be in entitiy?
+    // I see only enemy and player having a relevant EntityState
+    // Perhaps this should be moved somewhere else?
+    // It is a bit like this:
+
+    ```
+    public class Penguin extends Bird {
+
+        /**
+         * Penguins do not fly
+         * @return Always returns null.
+         */
+        @Override
+        protected void fly() {
+            return null
+        }
+    }
+    ```
 
     @Override
     public boolean isToRemove() {
