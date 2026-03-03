@@ -16,6 +16,10 @@ stop an evil professor’s experiment.
 # General info
  * Tilesets size 32x32
 
+# Help how do i run the code, this is my first time using java.
+:(
+<!-- Hvordan kjører spillet? Hva må jeg skrive i terminalen? -->
+<!-- Hvordan kjører jeg testene? -->
 
 
 ## Code Structure
