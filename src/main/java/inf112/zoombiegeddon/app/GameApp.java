@@ -12,7 +12,7 @@ import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import inf112.zoombiegeddon.audio.AudioManager;
 import inf112.zoombiegeddon.audio.AudioService;
 import inf112.zoombiegeddon.audio.Sfx;
-import inf112.zoombiegeddon.view.FontGenerator;
+import inf112.zoombiegeddon.view.FontGenerator; // unused imports? On vscode try highlighting your imports and pressing "ctrl + ."
 import inf112.zoombiegeddon.model.animations.AnimationHandler;
 import inf112.zoombiegeddon.model.world.background.ParallaxBackground;
 import inf112.zoombiegeddon.view.screens.LoadingScreen;
