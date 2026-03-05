@@ -77,6 +77,7 @@ public class Level0 extends AbstractLevel {
      *
      * @param delta The time in seconds since the last frame.
      */
+    // Is this going to be different between levels? -> abstract
     @Override
     protected void update(float delta) {
         super.update(delta);
