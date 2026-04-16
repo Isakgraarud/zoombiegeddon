@@ -202,6 +202,10 @@ public class AudioManager implements IAudioService, IEventListener {
                 break;
             case PICKUP_HEALTH:
                 playSfx(Sfx.HEAL_PICKUP);
+                break;
+            case PICKUP_SPEED:
+                playSfx(Sfx.SPEED);
+                break;
             default:
                 break;
         }
