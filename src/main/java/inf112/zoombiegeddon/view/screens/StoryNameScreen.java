@@ -33,18 +33,18 @@ public class StoryNameScreen extends AbstractScreen {
         }
 
         TextField nameField = new TextField(currentName, app.getAssets().getSkin());
-        nameField.setMessageText("Enter player name");
+        nameField.setMessageText("Player Name... ");
         table.add(nameField).width(buttonWidth).height(buttonHeight).padBottom(220).row();
 
         UIUtils.addButton("START STORY", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.startStoryRun(nameField.getText());
+                    app.getStoryManager().startRun(nameField.getText());
                     app.setScreen(new StoryScreen(app));
                 });
 
         UIUtils.addButton("BACK", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.finishStoryRun();
+                    app.getStoryManager().finishRun();
                     app.setScreen(new MainMenuScreen(app));
                 });
     }

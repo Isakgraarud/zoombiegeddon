@@ -36,46 +36,33 @@ public class PickLevelScreen extends AbstractScreen {
         }
 
         formatText("PICK LEVEL", Color.WHITE, 6f);
-        table.getCell(table.getChildren().peek()).expandY().top().padTop(-60);
         table.row().padTop(10);
-
-        String currentName = app.getCurrentPlayerName();
-        if (currentName == null) {
-            currentName = "";
-        }
-        TextField nameField = new TextField(currentName, app.getAssets().getSkin());
-        nameField.setMessageText("Skriv inn navnet ditt");
-        table.add(nameField).width(buttonWidth).height(buttonHeight).padBottom(280).row();
 
         UIUtils.addButton("LEVEL 1", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.finishStoryRun();
-                    app.setCurrentPlayerName(nameField.getText());
+                    app.getStoryManager().finishRun();
                     app.setScreen(new Level1(app));
                 });
 
         UIUtils.addButton("LEVEL 2", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.finishStoryRun();
-                    app.setCurrentPlayerName(nameField.getText());
+                    app.getStoryManager().finishRun();
                     app.setScreen(new Level2(app));
                 });
 
-        UIUtils.addButton("LEVEL 3", skin, table, buttonWidth, buttonHeight,
+        UIUtils.addButton("PLACEHOLDER", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.setCurrentPlayerName(nameField.getText());
                     app.setScreen(new Level3(app));
                 });
 
         UIUtils.addButton("PLACEHOLDER", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.setCurrentPlayerName(nameField.getText());
                     //app.setScreen(new );
                 });
 
         UIUtils.addButton("BACK", skin, table, buttonWidth, buttonHeight,
                 () -> {
-                    app.finishStoryRun();
+                    app.getStoryManager().finishRun();
                     app.setScreen(new MainMenuScreen(app));
                 });
     }
