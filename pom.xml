@@ -214,6 +214,7 @@
 
 				<configuration>
 					<excludes>
+					<!-- bra! -->
 						<exclude>**/view/**</exclude>
 					</excludes>
 				</configuration>
