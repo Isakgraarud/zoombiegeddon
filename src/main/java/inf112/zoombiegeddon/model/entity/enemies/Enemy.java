@@ -254,6 +254,7 @@ public class Enemy extends Entity implements IDamageable {
     @Override
     public void setHeight() {
         //TODO: IMPLEMENT METHODE
+        // Does this need to be here? Old code
     }
 
     /**
