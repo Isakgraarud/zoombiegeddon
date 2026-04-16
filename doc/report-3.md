@@ -65,6 +65,8 @@ Flyten ser slik ut:
     * **Akseptansekriterie:**
         * Når spillet åpnes skal man umiddelbart se splash screen med relevant info.
         * Skjermen forsvinner automatisk etter et gitt antall sekunder, og går over i startmenyen.
+    * Arbeidsoppgave:*
+      * Hvilken kode må skrives?
 
 #### 2. Startmeny og instillinger
 * **Som spiller vil jeg kunne starte et nytt spill for å komme i gang,**
