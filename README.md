@@ -54,3 +54,6 @@ stop an evil professor’s experiment.
 * Run unit tests with `mvn test`
 
 
+<!-- Bilder laget med AI, si at de har det -->
+
+<!-- Sangen må også få credits -->
