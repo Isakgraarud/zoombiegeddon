@@ -11,35 +11,6 @@ leaderboards: {
 			livesLeft: 2
 			timeUsed: 43.2
 		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level1
-			score: 4181
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 31.919151
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level1
-			score: 4178
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 32.270042
-		}
-	]
-	level2: [
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level2
-			score: 3093
-			collectedItems: 0
-			livesLeft: 1
-			timeUsed: 40.70236
-		}
 	]
 }
 }

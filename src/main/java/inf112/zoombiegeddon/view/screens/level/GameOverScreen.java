@@ -19,6 +19,9 @@ public class GameOverScreen extends AbstractScreen {
 
     private Texture background;
 
+    /**
+     * Defines how the retry button should behave on the game over screen.
+     */
     public enum RetryMode {
         NONE,
         STORY,
