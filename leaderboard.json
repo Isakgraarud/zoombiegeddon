@@ -1,53 +1,7 @@
 {
 leaderboards: {
 	class: java.util.HashMap
-	storymode: []
 	level1: [
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Alice
-			boardId: level1
-			score: 9800
-			collectedItems: 15
-			livesLeft: 3
-			timeUsed: 28.5
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Bob
-			boardId: level1
-			score: 7500
-			collectedItems: 12
-			livesLeft: 2
-			timeUsed: 35.1
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level1
-			score: 4285
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 21.500175
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level1
-			score: 4316
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 18.429749
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level1
-			score: 4273
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 22.783398
-		}
 		{
 			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
 			playerName: Theo
@@ -61,39 +15,19 @@ leaderboards: {
 			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
 			playerName: Player
 			boardId: level1
-			score: 3924
+			score: 4181
 			collectedItems: 0
 			livesLeft: 3
-			timeUsed: 57.62935
+			timeUsed: 31.919151
 		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Charlie
-			boardId: level1
-			score: 3100
-			collectedItems: 6
-			livesLeft: 1
-			timeUsed: 57.8
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Dana
-			boardId: level1
-			score: 1500
-			collectedItems: 3
-			livesLeft: 0
-			timeUsed: 72.4
-		}
-	]
-	level3: [
 		{
 			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
 			playerName: Player
-			boardId: level3
-			score: 4066
+			boardId: level1
+			score: 4178
 			collectedItems: 0
 			livesLeft: 3
-			timeUsed: 43.47026
+			timeUsed: 32.270042
 		}
 	]
 	level2: [
@@ -101,28 +35,10 @@ leaderboards: {
 			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
 			playerName: Player
 			boardId: level2
-			score: 3934
+			score: 3093
 			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 56.602432
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level2
-			score: 3917
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 58.321644
-		}
-		{
-			class: inf112.zoombiegeddon.model.leaderboard.LeaderboardEntry
-			playerName: Player
-			boardId: level2
-			score: 3888
-			collectedItems: 0
-			livesLeft: 3
-			timeUsed: 61.25133
+			livesLeft: 1
+			timeUsed: 40.70236
 		}
 	]
 }

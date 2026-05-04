@@ -31,6 +31,7 @@ public class AssetConstants {
     public static final String BG_NATURE_1   = "assets/backgrounds/forest_plan1.png";
     public static final String BG_NATURE_2   = "assets/backgrounds/forest_plan2.png";
     public static final String BG_NATURE_3   = "assets/backgrounds/forest_plan3.png";
+    public static final String GAME_OVER   = "assets/backgrounds/gameover1.png";
 
     // Shaders
     public static final String SHADER_VERTEX = "assets/shaders/vertex.glsl";
