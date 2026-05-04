@@ -5,6 +5,8 @@ import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 import inf112.zoombiegeddon.app.AssetConstants;
 import inf112.zoombiegeddon.app.GameApp;
+import inf112.zoombiegeddon.events.GameEvent;
+import inf112.zoombiegeddon.events.GameEventBus;
 import inf112.zoombiegeddon.view.screens.AbstractScreen;
 import inf112.zoombiegeddon.view.screens.menus.MainMenuScreen;
 import inf112.zoombiegeddon.view.screens.menus.PickLevelScreen;
@@ -46,6 +48,9 @@ public class GameOverScreen extends AbstractScreen {
     @Override
     public void buildScreen() {
         clearTable();
+
+        GameEventBus.post(GameEvent.PLAYER_DEATH);
+        GameEventBus.post(GameEvent.MENU_STARTED);
 
         float bw = buttonWidth * 1.3f;
         float bh = buttonHeight * 1.3f;
